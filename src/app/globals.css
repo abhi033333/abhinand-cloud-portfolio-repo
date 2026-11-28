@@ -1,0 +1,87 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Colour tokens (RGB triplets so Tailwind opacity modifiers work).
+   Light: cool paper and navy ink. Dark: navy blueprint. */
+:root {
+  --bg: 241 244 248;
+  --surface: 255 255 255;
+  --fg: 16 35 59;
+  --muted: 74 91 114;
+  --line: 203 213 225;
+  --accent: 29 78 216;
+  --on-accent: 255 255 255;
+  color-scheme: light;
+}
+
+.dark {
+  --bg: 11 27 46;
+  --surface: 16 35 59;
+  --fg: 230 238 247;
+  --muted: 147 165 188;
+  --line: 31 53 80;
+  --accent: 125 211 252;
+  --on-accent: 11 27 46;
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: rgb(var(--bg));
+  color: rgb(var(--fg));
+  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background-color: rgb(var(--accent) / 0.25);
+}
+
+:focus-visible {
+  outline: 2px solid rgb(var(--accent));
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* Faint drafting grid behind the architecture diagram */
+.blueprint-grid {
+  background-color: rgb(var(--surface) / 0.4);
+  background-image:
+    linear-gradient(rgb(var(--line) / 0.55) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(var(--line) / 0.55) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* The one animated moment on the page: the diagram assembles top to bottom. */
+@keyframes step-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.step {
+  opacity: 0;
+  animation: step-in 0.6s ease-out forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .step {
+    opacity: 1;
+    animation: none;
+  }
+  * {
+    transition-duration: 0.01ms !important;
+  }
+}

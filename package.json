@@ -1,21 +1,24 @@
 {
-  "name": "abhinand-cloud-portfolio",
+  "name": "abhinand-krishna-cloud-portfolio",
   "version": "1.0.0",
   "private": true,
+  "description": "Portfolio website of Abhinand Krishna J, an entry-level AWS Cloud and DevOps engineer.",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start"
   },
-  "engines": { "node": ">=18.17.0" },
   "dependencies": {
-    "next": "^14.2.15",
-    "react": "^18.3.1",
-    "react-dom": "^18.3.1"
+    "next": "^15.5.24",
+    "react": "^19.2.1",
+    "react-dom": "^19.2.1"
   },
   "devDependencies": {
     "autoprefixer": "^10.4.20",
     "postcss": "^8.4.47",
     "tailwindcss": "^3.4.14"
+  },
+  "engines": {
+    "node": ">=18.18.0"
   }
 }
