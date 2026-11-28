@@ -3,9 +3,9 @@ import Architecture from "./Architecture";
 
 const btn = "inline-flex items-center rounded px-4 py-2.5 text-sm font-medium transition";
 const facts = [
-  ["6 months", "AWS cloud internship"],
-  ["2", "hands-on AWS projects"],
-  ["Red Hat", "Linux and CCNA training"],
+  ["6 months", "cloud internship"],
+  ["3", "hands-on cloud & DevOps projects"],
+  ["AWS / Linux", "cloud and systems training"],
 ];
 
 export default function Hero() {

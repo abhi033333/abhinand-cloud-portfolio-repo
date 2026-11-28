@@ -1,7 +1,7 @@
 // All portfolio content lives here. Edit this file to update the site.
 export const profile = {
   name: "Abhinand Krishna J",
-  title: "Entry-Level DevOps / Cloud Engineer",
+  title: "DevOps Engineer | AWS Cloud Engineer",
   headline:
     "Computer Science Engineering graduate (2025) with completed Cloud Computing and DevOps training, internship exposure to AWS infrastructure and Linux administration, and hands-on project work across AWS architecture, shared storage and CI/CD deployment.",
   location: "Kerala, India",
@@ -10,8 +10,8 @@ export const profile = {
   phoneHref: "+919656587998",
   linkedin: "https://www.linkedin.com/in/abhinand-krishna-j-559437219",
   github: "https://github.com/abhi033333",
-  resume: "/Abhinand_Krishna_J_Resume.pdf",
-  roles: ["Entry-Level DevOps Engineer", "Cloud Infrastructure Engineer"],
+  resume: "/Abhinand_Krishna_J_DevOps_Resume.pdf",
+  roles: ["DevOps Engineer", "AWS Cloud Engineer", "Cloud Infrastructure Engineer", "Linux Support Engineer", "Network Support Engineer"],
   about: [
     "Computer Science Engineering graduate (2025) with completed Cloud Computing and DevOps training and internship exposure to AWS cloud infrastructure, Linux administration, and resource monitoring.",
     "Practical project work includes an AWS three-tier WordPress application, Amazon EFS shared storage across two Linux web servers, and a Jenkins CI/CD pipeline that builds a Java web application with Maven and deploys the WAR file to Apache Tomcat."
@@ -63,10 +63,6 @@ export const projects = [
   },
 ];
 
-export const otherWork = {
-  name: "Early Detection of Cardiac Arrest in Newborns",
-  text: "Worked on data-driven approaches for early prediction of cardiac arrest. The work shaped how I think about monitoring and alerting thresholds.",
-};
 
 export const experience = {
   role: "Cloud Computing Intern",
@@ -118,10 +114,9 @@ export const education = {
 };
 
 export const completedTraining = [
-  "Cloud Computing and DevOps — Besant Technologies",
-  "Linux (Red Hat OS)",
-  "CCNA Networking Fundamentals"
+  "Cloud Computing and DevOps Training — Besant Technologies",
+  "Linux (Red Hat OS) — Training",
+  "CCNA Networking Fundamentals — Training"
 ];
 
 export const softSkills = ["Problem-solving", "Critical thinking", "Communication", "Teamwork", "Time management", "Adaptability", "Decision-making", "Attention to detail"];
-export const certifications = completedTraining;

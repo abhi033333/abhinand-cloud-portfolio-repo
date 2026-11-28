@@ -3,7 +3,7 @@ import Hero from "@/components/Hero";
 import Section, { Bullets, Tag } from "@/components/Section";
 import ProjectCard from "@/components/ProjectCard";
 import {
-  profile, projects, otherWork, experience, skills, training, education, certifications, softSkills,
+  profile, projects, experience, skills, training, education, completedTraining, softSkills,
 } from "@/data/content";
 
 export default function Home() {
@@ -22,10 +22,6 @@ export default function Home() {
         <Section id="projects" title="Projects">
           <div className="space-y-6">
             {projects.map((p) => <ProjectCard key={p.name} project={p} />)}
-            <article className="rounded-lg border border-line p-5 sm:p-6">
-              <h3 className="text-lg font-semibold">{otherWork.name}</h3>
-              <p className="mt-2 max-w-2xl text-[15px] text-muted">{otherWork.text}</p>
-            </article>
           </div>
         </Section>
 
@@ -57,8 +53,8 @@ export default function Home() {
               <h3 className="font-medium">{education.degree}</h3>
               <p className="text-sm text-muted">{education.school}</p>
               <p className="text-sm text-muted">{education.period} · {education.extra}</p>
-              <h3 className="mt-6 font-medium">Certification</h3>
-              {certifications.map((c) => <p key={c} className="text-sm text-muted">{c}</p>)}
+              <h3 className="mt-6 font-medium">Completed training</h3>
+              {completedTraining.map((item) => <p key={item} className="text-sm text-muted">{item}</p>)}
             </div>
             <div>
               <h3 className="mb-3 font-medium">{training.title}</h3>
@@ -69,14 +65,14 @@ export default function Home() {
 
         <Section id="contact" title="Contact">
           <p className="mb-6 max-w-xl text-muted">
-            I'm looking for an entry-level AWS Cloud Engineer, Cloud Support Engineer, Linux Administrator or DevOps Engineer role.
+            I'm looking for DevOps, AWS Cloud, Cloud Infrastructure, Linux Support, and Network Support opportunities.
           </p>
           <ul className="space-y-2 text-[15px]">
             <li><a className="text-accent underline underline-offset-4" href={`mailto:${profile.email}`}>{profile.email}</a></li>
             <li><a className="text-accent underline underline-offset-4" href={`tel:${profile.phoneHref}`}>{profile.phone}</a></li>
             <li><a className="text-accent underline underline-offset-4" href={profile.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
             <li><a className="text-accent underline underline-offset-4" href={profile.github} target="_blank" rel="noopener noreferrer">GitHub</a></li>
-            <li><a className="text-accent underline underline-offset-4" href={profile.resume} download>Download resume (PDF)</a></li>
+            <li><a className="text-accent underline underline-offset-4" href={profile.resume} download>Download updated resume (PDF)</a></li>
           </ul>
         </Section>
       </main>
