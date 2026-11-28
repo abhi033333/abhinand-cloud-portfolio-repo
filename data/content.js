@@ -124,3 +124,4 @@ export const completedTraining = [
 ];
 
 export const softSkills = ["Problem-solving", "Critical thinking", "Communication", "Teamwork", "Time management", "Adaptability", "Decision-making", "Attention to detail"];
+export const certifications = completedTraining;
